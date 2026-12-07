@@ -37,12 +37,12 @@ release, and the footer links in
   (`<N>` is that version's number), so what a user agreed to stays readable.
   Typos and pure clarifications keep the version.
 - **Keep the documents true to the game.** The privacy policy names every
-  place data leaves the device. Today the game is in development, and the
-  policy says so in its "Space Riders (in Development)" section; before the
-  first release that section is replaced by one for each thing the game
-  does (what stays on the device, every service it talks to, accounts,
-  sync, analytics, purchases), and the terms gain the price, platforms and
-  stores. A release that adds a service, a request or a stored value
+  place data leaves the device. Its "The Space Riders Game" section has
+  one entry for each thing the game does (what stays on the device, usage
+  stats, the leaderboard, online races, ads in the iOS app), and its
+  providers section names every service the game talks to. Before the first
+  release the terms gain the price, platforms and stores. A release that
+  adds a service, a request or a stored value
   updates the policy before it ships, together with the game's privacy
   manifest and the store's privacy label.
 - Each file is a standalone page: a short shared header (charset, viewport,
